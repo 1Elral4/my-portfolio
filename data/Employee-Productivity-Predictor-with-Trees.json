@@ -1,0 +1,14 @@
+
+{
+  "title": "Garment Employee Productivity Predictor",
+  "description": "Machine learning model predicting garment factory worker productivity using Random Forest regression. Features comprehensive EDA, data preprocessing, and achieves 83% R² score. Analyzes key factors including incentives, targeted productivity, SMV, and operational metrics.",
+  "icon": "🏭",
+  "tags": ["Machine Learning", "Python", "Scikit-learn", "Random Forest", "Regression", "Data Analysis", "Manufacturing"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Employee-Productivity-Predictor-with-Trees",
+      "icon": "📂"
+    }
+  ]
+}

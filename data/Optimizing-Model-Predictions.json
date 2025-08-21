@@ -1,0 +1,14 @@
+
+{
+  "title": "Forest Fire Damage Prediction Model",
+  "description": "Machine learning project optimizing model predictions for forest fire damage extent using various strategies including outlier handling, K-fold cross validation, regularization, and non-linear models. Built using the UCI Forest Fires dataset with feature engineering, polynomial features, PCA dimensionality reduction, and ensemble methods to achieve RMSE of 64 hectares.",
+  "icon": "🔥",
+  "tags": ["Python", "Scikit-learn", "Machine Learning", "Random Forest", "Feature Engineering", "Cross Validation", "PCA", "Pandas", "Seaborn"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Optimizing-Model-Predictions",
+      "icon": "📂"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Space Titanic Passenger Transportation Prediction",
+  "description": "Multi-algorithm classification model predicting which passengers were transported to an alternate dimension aboard the Spaceship Titanic. Features comprehensive EDA, feature engineering (cabin decomposition, spending aggregation, family grouping), mutual information analysis, and model comparison across KNN, SVM, Random Forest, and Gradient Boosting. Includes hyperparameter tuning and feature selection achieving 89% ROC-AUC with optimized pipeline handling missing data.",
+  "icon": "🚀",
+  "tags": ["Python", "Scikit-learn", "Pandas", "Classification", "Feature Engineering", "Pipeline", "Hyperparameter Tuning", "EDA", "Cross Validation", "Kaggle Competition"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Spaceship-Titanic/",
+      "icon": "📓"
+    }
+  ]
+}
+
+
+

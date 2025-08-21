@@ -1,0 +1,13 @@
+{
+  "title": "Credit Card Customer Segmentation Analysis",
+  "description": "K-means clustering analysis to segment 10,000+ credit card customers into 6 distinct groups based on transaction behavior, income, and credit utilization. Includes comprehensive EDA, feature engineering, elbow method optimization, and actionable business insights for targeted marketing strategies.",
+  "icon": "💳",
+  "tags": ["Python", "K-means", "Pandas", "Customer Segmentation", "EDA", "Banking Analytics", "Scikit-learn"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Credit-Card-Customer-Segmentation",
+      "icon": "📓"
+    }
+  ]
+}

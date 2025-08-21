@@ -1,0 +1,18 @@
+{
+  "title": "Data Engineering Bootcamp Certificate by DataExpert.io",
+  "description": "Comprehensive Data Engineering bootcamp (100+ hours) covering dimensional and fact data modeling, Apache Spark fundamentals, analytical patterns, real-time pipelines with Flink and Kafka, data visualization, pipeline maintenance, KPIs and experimentation, and data quality patterns. Hands-on experience with modern data engineering tools and techniques.",
+  "icon": "🔧",
+  "tags": ["Data Engineering", "Apache Spark", "Kafka", "Flink", "SQL", "Data Modeling", "ETL", "Real-time Pipelines", "Data Quality"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/data-engineer-handbook",
+      "icon": "📓"
+    },
+    {
+      "text": "Certificate",
+      "url": "https://learn.dataexpert.io/certification/danguerracar57417/yt-bootcamp-completion",
+      "icon": "🎓"
+    }
+  ]
+}

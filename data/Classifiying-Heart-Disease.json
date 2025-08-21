@@ -1,0 +1,13 @@
+{
+  "title": "Heart Disease Classifier",
+  "description": "Machine learning model using logistic regression to classify heart disease presence in patients. Features comprehensive EDA, feature engineering with correlation analysis, one-hot encoding for categorical variables, and hyperparameter optimization achieving 83% accuracy on UCI Heart Disease dataset.",
+  "icon": "🫀",
+  "tags": ["Python", "Scikit-learn", "Pandas", "Machine Learning", "Logistic Regression", "Healthcare Analytics"],
+  "links": [
+   {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Classifiying-Heart-Disease",
+      "icon": "📂"
+    }
+  ]
+}

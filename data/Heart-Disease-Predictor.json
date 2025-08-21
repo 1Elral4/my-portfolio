@@ -1,0 +1,13 @@
+{
+  "title": "Heart Disease Prediction Model",
+  "description": "K-Nearest Neighbors classifier for predicting cardiovascular disease risk using clinical and demographic factors. Features comprehensive EDA, feature selection based on correlation analysis, hyperparameter optimization with GridSearch, and achieves 82% accuracy on test data.",
+  "icon": "❤️",
+  "tags": ["Python", "Scikit-learn", "Pandas", "KNN", "GridSearchCV", "Healthcare Analytics", "Feature Engineering", "Medical Prediction"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Heart-Disease-Predictor/tree/main",
+      "icon": "📓"
+    }
+  ]
+}

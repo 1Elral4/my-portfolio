@@ -1,0 +1,14 @@
+{
+  "title": "Employee Exit Survey Analysis - DETE & TAFE Queensland",
+  "description": "Comprehensive analysis of employee resignation patterns using exit survey data from Queensland's Department of Education and TAFE institutes. Explores dissatisfaction rates across career stages, revealing that 51.6% of established employees and 44.8% of veteran employees resign due to dissatisfaction, compared to 30.2% of new employees.",
+  "icon": "👥",
+  "tags": ["Python", "Pandas", "Data Analysis", "HR Analytics", "Employee Retention", "Exit Surveys", "Queensland Government"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Data-Cleaning",
+      "icon": "📓"
+    }
+  ]
+}
+

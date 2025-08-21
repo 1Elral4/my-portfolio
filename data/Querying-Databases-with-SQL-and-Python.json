@@ -1,0 +1,14 @@
+
+{
+  "title": "SQL Database Analysis: Customer & Sales Intelligence",
+  "description": "Comprehensive SQL analysis of two databases using Python and Jupyter Notebooks. Scale model car sales analysis (SQLite) examining product ordering strategies, customer segmentation, and acquisition costs. Northwind Traders analysis (PostgreSQL) evaluating employee performance, product categories, sales trends, and customer behavior patterns with advanced SQL queries and data visualization.",
+  "icon": "📊",
+  "tags": ["SQL", "Python", "PostgreSQL", "SQLite", "Business Intelligence", "Customer Analytics", "Sales Analysis", "Database Querying", "Jupyter Notebook", "Pandas"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Querying-Databases-with-SQL-and-Python",
+      "icon": "📓"
+    }
+  ]
+}

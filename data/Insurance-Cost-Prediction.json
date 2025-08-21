@@ -1,0 +1,13 @@
+{
+  "title": "Insurance Cost Prediction Model",
+  "description": "Linear regression model for predicting medical insurance costs using demographic and health factors. Includes exploratory data analysis, feature engineering, correlation analysis, and model evaluation with R² of 0.75 on test data.",
+  "icon": "🏥",
+  "tags": ["Python", "Scikit-learn", "Pandas", "Linear Regression", "EDA", "Healthcare Analytics"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Insurance-Cost-Prediction",
+      "icon": "📓"
+    }
+  ]
+}

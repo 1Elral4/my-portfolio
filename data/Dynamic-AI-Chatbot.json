@@ -1,0 +1,13 @@
+{
+  "title": "Dynamic AI Chatbot",
+  "description": "ChatyBot: A Streamlit-based conversational assistant with customizable personas, token management, and conversation history. Built using Together AI API with adjustable settings for temperature, max tokens, and system messages. Includes experimental Jupyter notebook for multi-assistant meeting scenarios.",
+  "icon": "🤖",
+  "tags": ["Python", "Streamlit", "Together AI", "Chatbot", "NLP", "Conversational AI", "API Integration"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Dynamic-AI-Chatbot",
+      "icon": "📓"
+    }
+  ]
+}

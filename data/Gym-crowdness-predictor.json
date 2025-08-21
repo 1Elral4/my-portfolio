@@ -1,0 +1,13 @@
+{
+  "title": "Gym Crowdness Predictor",
+  "description": "Machine learning project predicting optimal gym visit times to avoid crowds. Features exploratory data analysis, regression modeling with SGD, hyperparameter tuning via GridSearch, and classification approach achieving 80% accuracy in crowd detection.",
+  "icon": "🏋️‍♀️",
+  "tags": ["Python", "Scikit-learn", "Pandas", "Machine Learning", "Data Analysis", "SGD Regressor"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Gym-crowdness-predictor",
+      "icon": "📓"
+    }
+  ]
+}

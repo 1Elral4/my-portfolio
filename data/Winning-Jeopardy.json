@@ -1,0 +1,16 @@
+
+{
+  "title": "Jeopardy Question Analysis for Winning Strategy",
+  "description": "Data analysis of 200k+ Jeopardy questions to identify winning patterns. Includes question-answer correlation analysis, question repetition studies, and chi-squared testing to find high-value question indicators. Reveals that 87% of answers don't appear in questions and 65% of questions contain repeated terms.",
+  "icon": "🎯",
+  "tags": ["Python", "Pandas", "Data Analysis", "Chi-squared Test", "EDA", "Game Strategy", "Statistical Analysis"],
+  "links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/1Elral4/Winning-Jeopardy",
+      "icon": "📓"
+    }
+  ]
+}
+
+
